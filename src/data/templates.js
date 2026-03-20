@@ -127,7 +127,7 @@ const templates = [
     .sidebar-name { font-size: 1.3rem; font-weight: 800; color: #fff; }
     .sidebar-role { font-size: 0.8rem; color: #555; margin-top: 4px; letter-spacing: 1px; }
     .nav { display: flex; flex-direction: column; gap: 4px; }
-    .nav a { text-decoration: none; color: #555; font-size: 0.85rem; padding: 8px 0; border-bottom: 1px solid #1a1a1a; transition: color 0.2s; }
+    .nav a { text-decoration: none; color: #555; font-size: 0.85rem; padding: 8px 0; border-bottom: 1px solid #1a1a1a; transition: color 0.2s; cursor: pointer; }
     .nav a:hover { color: #fff; }
     .sidebar-links { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
     .sidebar-links a { text-decoration: none; color: #444; font-size: 0.8rem; }
@@ -173,11 +173,11 @@ const templates = [
       <div class="sidebar-name">${form.name}</div>
       <div class="sidebar-role">${form.role}</div>
     </div>
-    <nav class="nav">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+      <nav class="nav">
+      <a onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); return false;">About</a>
+      <a onclick="document.getElementById('skills').scrollIntoView({behavior:'smooth'}); return false;">Skills</a>
+      <a onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'}); return false;">Projects</a>
+      <a onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); return false;">Contact</a>
     </nav>
     <div class="sidebar-links">
       <a href="mailto:${form.email}">${form.email}</a>
